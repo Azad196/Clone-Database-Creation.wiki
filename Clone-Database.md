@@ -1,6 +1,6 @@
-In VM1/Server1
+# In VM1/Server1
 
-1. Set listener
+## 1. Set listener
 
 <img width="997" height="727" alt="image" src="https://github.com/user-attachments/assets/f24ec5a7-3087-49c7-af62-ac27f3385e8e" />
 
@@ -17,7 +17,7 @@ In VM1/Server1
 <img width="770" height="647" alt="image" src="https://github.com/user-attachments/assets/4a4dd5d8-9507-4341-bc32-aa26e2867f61" />
 
 
-2. Backup databse plus archivelog
+## 2. Backup databse plus archivelog
 
 <img width="858" height="742" alt="image" src="https://github.com/user-attachments/assets/395a9912-9115-45cc-aace-869c58ff0872" />
 
@@ -26,17 +26,17 @@ In VM1/Server1
 <img width="1396" height="227" alt="image" src="https://github.com/user-attachments/assets/a42d506c-0621-4caf-93e5-a58d6a116eae" />
 
 
-In VM2/Server2
+# In VM2/Server2
 
-1. Install linux
+## 1. Install linux
 
-Fresh new Oracle Linux installed
+## Fresh new Oracle Linux installed
 
-2. Install 19c oracle (set pre-requisite for 19c)
+## 2. Install 19c oracle (set pre-requisite for 19c)
 
-Oracle 19c installed.
+## Oracle 19c installed.
 
-3. vi /etc/oratab
+## 3. vi /etc/oratab
 
 <img width="406" height="25" alt="image" src="https://github.com/user-attachments/assets/317cfa15-2ab5-42b0-9591-c464f7302562" />
 
@@ -44,7 +44,7 @@ Oracle 19c installed.
 
 <img width="587" height="156" alt="image" src="https://github.com/user-attachments/assets/7c7328b7-68ed-4c66-bf60-3bf5aa79e1cb" />
 
-4. Ping tns
+## 4. Ping tns
 
 <img width="628" height="77" alt="image" src="https://github.com/user-attachments/assets/d31ce500-3b75-45cd-a729-d93dbd5b0b94" />
 
@@ -60,7 +60,7 @@ Oracle 19c installed.
 
 <img width="1902" height="326" alt="image" src="https://github.com/user-attachments/assets/2ca1e55c-4c14-4724-be83-c80056b0483d" />
 
-5. Copy password file to dbs location as well as rename to the clone database.
+## 5. Copy password file to dbs location as well as rename to the clone database.
 
 <img width="1162" height="226" alt="image" src="https://github.com/user-attachments/assets/da768bc4-03b3-4d31-9b0c-e585f88a773c" />
 
@@ -73,7 +73,7 @@ Oracle 19c installed.
 <img width="762" height="182" alt="image" src="https://github.com/user-attachments/assets/68c80a0e-5d3f-4809-8587-a02712ab17bc" />
 
 
-6. 
+## 6. 
 
 <img width="468" height="25" alt="image" src="https://github.com/user-attachments/assets/d600f2b7-98d2-44c0-9817-f9e0ea2986d9" />
 
@@ -82,12 +82,12 @@ Oracle 19c installed.
 <img width="377" height="185" alt="image" src="https://github.com/user-attachments/assets/4e1a504d-9cd1-485e-874b-f49c11ada808" />
 
 
-7. Create adump, control01 and control02 locations
+## 7. Create adump, control01 and control02 locations
 
 <img width="1655" height="82" alt="image" src="https://github.com/user-attachments/assets/55c1c973-62fd-4869-b266-75499762f6da" />
 
 
-8. Startup to NOMOUNT mode
+## 8. Startup to NOMOUNT mode
 
 <img width="908" height="212" alt="image" src="https://github.com/user-attachments/assets/7fff863d-5d77-4024-8cc7-1e99eaa217b1" />
 
@@ -96,7 +96,7 @@ Oracle 19c installed.
 <img width="552" height="241" alt="image" src="https://github.com/user-attachments/assets/23e7261d-c04a-4461-b754-05292de9753d" />
 
 
-9. Enter into RMAN to create clone database
+## 9. Enter into RMAN to create clone database
 
 <img width="1007" height="322" alt="image" src="https://github.com/user-attachments/assets/db30c4eb-386f-4d96-aa11-625e25410c7f" />
 
