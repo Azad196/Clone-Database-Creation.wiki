@@ -21,7 +21,7 @@
 
 <img width="858" height="742" alt="image" src="https://github.com/user-attachments/assets/395a9912-9115-45cc-aace-869c58ff0872" />
 
-3. transfer password file to VM2/Server2
+## 3. transfer password file to VM2/Server2
 
 <img width="1396" height="227" alt="image" src="https://github.com/user-attachments/assets/a42d506c-0621-4caf-93e5-a58d6a116eae" />
 
