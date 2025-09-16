@@ -4,9 +4,15 @@ In VM1/Server1
 
 <img width="997" height="727" alt="image" src="https://github.com/user-attachments/assets/f24ec5a7-3087-49c7-af62-ac27f3385e8e" />
 
+.
+
 <img width="637" height="107" alt="image" src="https://github.com/user-attachments/assets/a0d50b55-0770-4c75-a500-30861d390ed1" />
 
+.
+
 <img width="812" height="652" alt="image" src="https://github.com/user-attachments/assets/a4ba6bb0-b800-4d85-9127-479360072884" />
+
+.
 
 <img width="770" height="647" alt="image" src="https://github.com/user-attachments/assets/4a4dd5d8-9507-4341-bc32-aa26e2867f61" />
 
@@ -65,3 +71,43 @@ Oracle 19c installed.
 .
 
 <img width="762" height="182" alt="image" src="https://github.com/user-attachments/assets/68c80a0e-5d3f-4809-8587-a02712ab17bc" />
+
+
+6. 
+
+<img width="468" height="25" alt="image" src="https://github.com/user-attachments/assets/d600f2b7-98d2-44c0-9817-f9e0ea2986d9" />
+
+.
+
+<img width="377" height="185" alt="image" src="https://github.com/user-attachments/assets/4e1a504d-9cd1-485e-874b-f49c11ada808" />
+
+
+7. Create adump, control01 and control02 locations
+
+<img width="1655" height="82" alt="image" src="https://github.com/user-attachments/assets/55c1c973-62fd-4869-b266-75499762f6da" />
+
+
+8. Startup to NOMOUNT mode
+
+<img width="908" height="212" alt="image" src="https://github.com/user-attachments/assets/7fff863d-5d77-4024-8cc7-1e99eaa217b1" />
+
+.
+
+<img width="552" height="241" alt="image" src="https://github.com/user-attachments/assets/23e7261d-c04a-4461-b754-05292de9753d" />
+
+
+9. Enter into RMAN to create clone database
+
+<img width="1007" height="322" alt="image" src="https://github.com/user-attachments/assets/db30c4eb-386f-4d96-aa11-625e25410c7f" />
+
+.
+
+<img width="672" height="142" alt="image" src="https://github.com/user-attachments/assets/28d03e73-d427-48e8-97a7-4f4972a38c3c" />
+
+.
+
+<img width="1633" height="777" alt="image" src="https://github.com/user-attachments/assets/ecd94da4-8af0-48d0-b309-5c2a4b2387af" />
+
+.
+
+<img width="1288" height="822" alt="image" src="https://github.com/user-attachments/assets/c2a77134-17dc-47e2-8ecb-1ed77ce2c3ca" />
